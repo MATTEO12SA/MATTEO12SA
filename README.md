@@ -23,7 +23,7 @@
     <tbody>
       <tr>
         <td>Bloque les pubs pendant les lives.</td>
-        <td>Filtre certaines pubs avant et pendant les VOD.</td>
+        <td>Filtre les pubs avant et pendant les VOD.</td>
       </tr>
     </tbody>
   </table>
