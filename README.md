@@ -1,21 +1,9 @@
-# Salut, moi c’est MATTEO12SA 👋
+[![Twitch Ad Block Directs & VOD](assets/twitch-ad-block-banner.webp)](https://github.com/MATTEO12SA/Twitch-Ad-Block-Directs-VOD)
 
-Je développe des jeux et des simulations pour le navigateur, et j’adapte des outils pour apprendre à coder en français. Je travaille surtout avec **TypeScript** et **JavaScript**.
+Un **userscript JavaScript pour Violentmonkey** qui bloque les pubs sur les directs Twitch et filtre certaines pubs dans les rediffusions.
 
-## Projets à découvrir
+**[Voir le projet ↗](https://github.com/MATTEO12SA/Twitch-Ad-Block-Directs-VOD)** · [Guide d’installation](https://github.com/MATTEO12SA/Twitch-Ad-Block-Directs-VOD#installation)
 
-### [Bounce Forge](https://github.com/MATTEO12SA/bounce-forge)
+---
 
-Un casse-briques pour ordinateur et mobile, avec 24 niveaux, un mode infini, un défi quotidien et un éditeur de niveaux. Développé avec **TypeScript** et **Phaser**.
-
-[Jouer à Bounce Forge](https://matteo12sa.github.io/bounce-forge/)
-
-### [Crème contre Café](https://github.com/MATTEO12SA/latte-vs-roast)
-
-Une simulation de conquête de territoire en **TypeScript**. Les deux camps s’affrontent automatiquement et tu peux rejouer une partie à l’identique.
-
-[Lancer la simulation](https://matteo12sa.github.io/latte-vs-roast/)
-
-### [freeCodeCamp FR Local](https://github.com/MATTEO12SA/freecodecamp-fr-local)
-
-Une adaptation non officielle de freeCodeCamp pour apprendre à coder en français, hors ligne et sans compte.
+Je me sers de **l’IA** pour développer et faire évoluer le script. Le projet s’appuie sur TwitchAdSolutions. [Crédits du projet](https://github.com/MATTEO12SA/Twitch-Ad-Block-Directs-VOD#cr%C3%A9dits).
