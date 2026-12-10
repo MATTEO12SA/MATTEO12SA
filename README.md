@@ -1,6 +1,6 @@
 <h1 align="center">Twitch Ad Block</h1>
 
-<p align="center"><strong>Moins de coupures pub sur Twitch.</strong></p>
+<p align="center"><strong>Pas de coupures pub sur Twitch.</strong></p>
 
 <p align="center"><kbd>JavaScript</kbd> <kbd>Violentmonkey</kbd></p>
 
