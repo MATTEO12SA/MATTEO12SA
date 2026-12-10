@@ -1,9 +1,13 @@
-[![Twitch Ad Block Directs & VOD](assets/twitch-ad-block-banner.webp)](https://github.com/MATTEO12SA/Twitch-Ad-Block-Directs-VOD)
+# Moi, c’est MATTEO12SA
 
-Un **userscript JavaScript pour Violentmonkey** qui bloque les pubs sur les directs Twitch et filtre certaines pubs dans les rediffusions.
+Je me sers de **l’IA** pour développer Twitch Ad Block et faire évoluer le script.
 
-**[Voir le projet ↗](https://github.com/MATTEO12SA/Twitch-Ad-Block-Directs-VOD)** · [Guide d’installation](https://github.com/MATTEO12SA/Twitch-Ad-Block-Directs-VOD#installation)
+## Twitch Ad Block · Directs & VOD
 
----
+Un script JavaScript pour **Violentmonkey** qui bloque les pubs des directs Twitch et filtre certaines pubs dans les rediffusions.
 
-Je me sers de **l’IA** pour développer et faire évoluer le script. Le projet s’appuie sur TwitchAdSolutions. [Crédits du projet](https://github.com/MATTEO12SA/Twitch-Ad-Block-Directs-VOD#cr%C3%A9dits).
+**[Voir le code](https://github.com/MATTEO12SA/Twitch-Ad-Block-Directs-VOD)** · [Guide d’installation](https://github.com/MATTEO12SA/Twitch-Ad-Block-Directs-VOD#installation)
+
+![Pellicule violette sur fond ivoire](assets/twitch-ad-block-pellicule.webp)
+
+<sub>Projet basé sur TwitchAdSolutions. <a href="https://github.com/MATTEO12SA/Twitch-Ad-Block-Directs-VOD#cr%C3%A9dits">Crédits du projet</a>.</sub>
